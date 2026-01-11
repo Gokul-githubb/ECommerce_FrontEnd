@@ -1,0 +1,30 @@
+/* AdvertisementBanner.css */
+.ad-banner {
+  width: 100%;
+  background: linear-gradient(90deg, #ffe484 0%, #fdcb6e 100%);
+  overflow: hidden;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.ad-text {
+  display: inline-block;
+  white-space: nowrap;
+  padding-left: 100%;
+  animation: scroll-left 14s linear infinite;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2d3436;
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}

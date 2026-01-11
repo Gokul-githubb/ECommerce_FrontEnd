@@ -1,0 +1,28 @@
+.form-control{
+    border-radius: 0 !important;
+}
+.user-heading {
+    color: #ffffff;                       /* White text */
+    font-weight: 700;                     /* Bold */
+    font-size: 1.25rem;                    /* Larger font */
+    margin-bottom: 1.5rem;                /* Space below */
+    border-left: 6px solid #c9ff08; 
+    padding-left: 14px;      /* Accent border */                   /* Inner spacing */
+    letter-spacing: 0.6px;                /* Better readability */
+    text-transform: capitalize;           /* Make it neat */
+    background: linear-gradient(
+        to right,
+        rgba(229, 241, 159, 0.79),
+        rgba(13, 110, 253, 0)
+    );                                    /* Soft gradient */
+    border-radius: 4px;                   /* Rounded touch */
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.2); /* Subtle shadow */
+    margin-top: 20px;
+  }
+
+  .form-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-shadow: none;
+    border-radius: 0;
+}

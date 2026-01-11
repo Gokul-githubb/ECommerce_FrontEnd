@@ -1,0 +1,25 @@
+.category-hover:hover {
+    transform: translateY(-5px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    /* box-shadow: 0 4px 8px rgba(0,0,0,0.2); */
+}
+
+.active-categorys{
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: white;
+    z-index: 2;
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.category-image {
+    width: 64px;
+    height: 64px;
+    border-radius: 10%;
+    border: 3px solid white;
+}

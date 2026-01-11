@@ -1,0 +1,25 @@
+.login-background {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url("https://images.unsplash.com/photo-1508780709619-79562169bc64?auto=format&fit=crop&w=1950&q=80"); */
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+
+.card{
+    background-color: white;
+    width: 100%;
+    max-width: 480px;
+    border: none;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+.card-body{
+    padding: 2rem;
+}
